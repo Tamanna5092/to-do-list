@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, rgb(168, 85, 247), rgb(240, 94, 167));
+    height: 100vh;
+}
+
+.container {
+    width: 50%;
+    margin: 100px auto;
+    background-color: white;
+    box-shadow: rgba(255, 255, 255, 0.5);
+    border-radius: 12px;
+    padding: 40px;
+}
+
+.title {
+    text-align: center;
+}
+
+.to-do-card {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    margin: 24px 0;
+    /* border: 2px solid greenyellow; */
+}
+
+.input {
+    flex-grow: 1;
+    padding: 16px 24px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    background-color: rgb(218, 217, 217);
+}
+
+.button {
+    position: absolute;
+    right: 0;
+    background-color: #ff5945;
+    font-weight: 600;
+    color: white;
+    padding: 16px 24px;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.list-container {
+    list-style: none;
+    gap: 12px;
+    /* border: 2px solid blueviolet */
+}
+
+.list-container li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0;
+    padding: 8px 16px;
+    cursor: pointer;
+    /* text-decoration: line-through; */
+    border: 2px solid rgb(118, 82, 152);
+}
+
+.checked {
+    accent-color: #ff5945;
+    margin-right: 8px;
+}
+
+.list-container li.checked-task div {
+    text-decoration: line-through;
+}
+
+.icon {
+    background-color: rgb(216, 216, 219);
+    width: 30px;
+    height: 30px;
+    color: #ff5945;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.icon:hover {
+    background-color: #ff5945;
+    color: white;
+}
