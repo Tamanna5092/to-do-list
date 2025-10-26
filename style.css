@@ -12,18 +12,27 @@
 }
 
 body {
-    background: linear-gradient(to right, rgb(168, 85, 247), rgb(240, 94, 167));
+    background: linear-gradient(to bottom right, rgb(174, 109, 235), rgb(232, 116, 174));
     height: 100vh;
 }
 
+
+.main-container {
+    width: 60%;
+    height: 100vh;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .container {
-    width: 50%;
-    margin: 100px auto;
     background-color: white;
     box-shadow: rgba(255, 255, 255, 0.5);
     border-radius: 12px;
     padding: 40px;
 }
+
 
 .title {
     text-align: center;
@@ -34,7 +43,6 @@ body {
     display: flex;
     justify-content: space-between;
     margin: 24px 0;
-    /* border: 2px solid greenyellow; */
 }
 
 .input {
@@ -59,10 +67,14 @@ body {
     cursor: pointer;
 }
 
+.button:hover {
+    background: linear-gradient(to bottom right, rgb(174, 109, 235), rgb(232, 116, 174));
+    color: white
+}
+
 .list-container {
     list-style: none;
     gap: 12px;
-    /* border: 2px solid blueviolet */
 }
 
 .list-container li {
@@ -72,13 +84,13 @@ body {
     margin: 12px 0;
     padding: 8px 16px;
     cursor: pointer;
-    /* text-decoration: line-through; */
     border: 2px solid rgb(118, 82, 152);
 }
 
 .checked {
     accent-color: #ff5945;
     margin-right: 8px;
+    cursor: pointer;
 }
 
 .list-container li.checked-task div {
@@ -99,4 +111,25 @@ body {
 .icon:hover {
     background-color: #ff5945;
     color: white;
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        width: 100%;
+        padding: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-container {
+        padding: 24px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .list-container li {
+        padding: 4px 8px;
+    }
 }

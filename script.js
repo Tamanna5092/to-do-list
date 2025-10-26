@@ -4,7 +4,10 @@ const listContainers = document.getElementById("list-containers");
 function addTask() {
   const taskText = inputBox.value;
   if (taskText === "") {
-    alert("Please write down a task before adding!");
+    Swal.fire({
+      icon: "error",
+      text: "Please write down a task before adding!",
+    });
     return;
   } else {
     let li = document.createElement("li");
@@ -14,6 +17,12 @@ function addTask() {
     li.addEventListener("click", handleTaskClick);
 
     saveDataInLocalStorage();
+    Swal.fire({
+      text: "Added Your To Do Task!",
+      icon: "success",
+      showConfirmButton: false,
+      timer: 1500,
+    });
   }
 }
 
@@ -24,6 +33,12 @@ function handleTaskClick(e) {
   if (clickedElementTag === "I" || clickedElementTag === "SPAN") {
     li.remove();
     saveDataInLocalStorage();
+    Swal.fire({
+      text: "Remove To Do List!",
+      icon: "success",
+      showConfirmButton: false,
+      timer: 1500,
+    });
     return;
   }
   //   checkbox checked
@@ -46,7 +61,7 @@ function getDataFromLocalStorage() {
   listContainers.querySelectorAll("li").forEach((li) => {
     li.addEventListener("click", handleTaskClick);
 
-    // checkbox checked after loaded
+    // checkbox checked after refresh
     const checkbox = li.querySelector('input[type="checkbox"]');
     if (li.classList.contains("checked-task") && checkbox) {
       checkbox.checked = true;

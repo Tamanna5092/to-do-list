@@ -10,19 +10,21 @@
 </head>
 
 <body>
-    <div class="container">
-        <h1 class="title">Add Your To Do List Here <i class="fa-solid fa-pen-to-square" style="color: #ff5945;"></i>
-        </h1>
-        <div class="to-do-card">
-            <input class="input" type="text" id="input-box" placeholder="Add Your Task">
-            <button onclick="addTask()" class="button">Add To Do</button>
+    <div class="main-container">
+        <div class="container">
+            <h1 class="title">Add Your To Do List Here <i class="fa-solid fa-pen-to-square" style="color: #ff5945;"></i>
+            </h1>
+            <div class="to-do-card">
+                <input class="input" type="text" id="input-box" placeholder="Add Your Task">
+                <button onclick="addTask()" class="button">Add To Do</button>
+            </div>
+            <ul class="list-container" id="list-containers">
+                <li>
+                    <div><input class="checked" type="checkbox"> Task</div>
+                    <span><i class="fa-solid fa-remove icon"></i></span>
+                </li>
+            </ul>
         </div>
-        <ul class="list-container" id="list-containers">
-            <li>
-                <div><input class="checked" type="checkbox"> Task</div>
-                <span><i class="fa-solid fa-remove icon"></i></span>
-            </li>
-        </ul>
     </div>
 </body>
 
