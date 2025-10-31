@@ -12,10 +12,9 @@
 }
 
 body {
-    background: linear-gradient(to bottom right, rgb(174, 109, 235), rgb(232, 116, 174));
     height: 100vh;
+    background-color: #0f1720;
 }
-
 
 .main-container {
     width: 60%;
@@ -27,8 +26,7 @@ body {
 }
 
 .container {
-    background-color: white;
-    box-shadow: rgba(255, 255, 255, 0.5);
+    background-color: #1a2430b3;
     border-radius: 12px;
     padding: 40px;
 }
@@ -36,6 +34,7 @@ body {
 
 .title {
     text-align: center;
+    color: #FAF9F6;
 }
 
 .to-do-card {
@@ -51,7 +50,8 @@ body {
     border: none;
     outline: none;
     border-radius: 40px;
-    background-color: rgb(218, 217, 217);
+    color: #F0F0F0;
+    background-color: #374151;
 }
 
 .button {
@@ -59,7 +59,7 @@ body {
     right: 0;
     background-color: #ff5945;
     font-weight: 600;
-    color: white;
+    color: #F0F0F0;
     padding: 16px 24px;
     border-radius: 40px;
     border: none;
@@ -68,8 +68,7 @@ body {
 }
 
 .button:hover {
-    background: linear-gradient(to bottom right, rgb(174, 109, 235), rgb(232, 116, 174));
-    color: white
+    background-color: #0f1720;
 }
 
 .list-container {
@@ -84,7 +83,8 @@ body {
     margin: 12px 0;
     padding: 8px 16px;
     cursor: pointer;
-    border: 2px solid rgb(118, 82, 152);
+    background-color: #374151;
+    color: #FAF9F6;
 }
 
 .checked {
@@ -98,7 +98,7 @@ body {
 }
 
 .icon {
-    background-color: rgb(216, 216, 219);
+    background-color: #F0F0F0;
     width: 30px;
     height: 30px;
     color: #ff5945;
@@ -109,8 +109,17 @@ body {
 }
 
 .icon:hover {
-    background-color: #ff5945;
-    color: white;
+    background-color: #0f1720;
+    color: #F0F0F0;
+
+}
+
+/* custom alert hover button color change */
+.swal2-styled.hoverButtonColor:hover {
+    background-color: #0f1720 !important; 
+}
+:root {
+--swal2-success: #0f1720;
 }
 
 @media (max-width: 768px) {

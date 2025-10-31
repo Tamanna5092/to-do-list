@@ -7,6 +7,11 @@ function addTask() {
     Swal.fire({
       icon: "error",
       text: "Please write down a task before adding!",
+      confirmButtonColor: '#ff5945',
+      customClass: {
+      confirmButton: 'hoverButtonColor'
+    },
+
     });
     return;
   } else {
