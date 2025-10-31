@@ -138,6 +138,10 @@ body {
         padding: 20px;
     }
 
+    .title{
+        font-size: large;
+    }
+
     .list-container li {
         padding: 4px 8px;
     }
